@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "todos": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/index.mjs",
+        "--data-dir=${PLUGIN_DATA}"
+      ],
+      "cwd": "${PLUGIN_DATA}",
+      "tools": {
+        "open_user_todos": {
+          "eager": true
+        },
+        "add_user_todo": {
+          "eager": true
+        },
+        "list_user_todos": {
+          "eager": true
+        },
+        "update_user_todo": {
+          "eager": true
+        },
+        "complete_user_todo": {
+          "eager": true
+        },
+        "dismiss_user_todo": {
+          "eager": true
+        }
+      }
+    }
+  }
+}

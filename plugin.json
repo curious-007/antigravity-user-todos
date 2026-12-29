@@ -1,0 +1,15 @@
+{
+  "name": "user-todos",
+  "displayName": "待办 · User Todos",
+  "version": "1.0.0",
+  "description": "Cross-conversation action-item & reminder sidebar for Antigravity: agents record user follow-ups with originating conversation context & verbatim transcript excerpts, auto-resolve on completion, and let users check off or dismiss items anytime.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "curious-007"
+  },
+  "suggestedPrompts": [
+    "打开待办面板，看看还有哪些我需要处理的事项",
+    "把“重启电脑并复查驱动状态”记到我的侧边栏待办里",
+    "我刚才把待办里的第一项做完了，帮我核验并消除"
+  ]
+}
